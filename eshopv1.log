@@ -1,0 +1,55 @@
+2025-12-02T09:54:49.936+01:00  INFO 20068 --- [eshopv1] [main] com.mwu.eshopv1.Eshopv1Application       : Starting Eshopv1Application using Java 21.0.8 with PID 20068 (G:\tech\architecture\code\eshopv1\target\classes started by mwu42 in G:\tech\architecture\code\eshopv1)
+2025-12-02T09:54:49.939+01:00  INFO 20068 --- [eshopv1] [main] com.mwu.eshopv1.Eshopv1Application       : No active profile set, falling back to 1 default profile: "default"
+2025-12-02T09:54:50.490+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-02T09:54:50.491+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-02T09:54:50.592+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 91 ms. Found 1 JPA repository interface.
+2025-12-02T09:54:50.622+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-12-02T09:54:50.623+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-12-02T09:54:50.634+01:00  INFO 20068 --- [eshopv1] [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.mwu.eshopv1.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-12-02T09:54:50.635+01:00  INFO 20068 --- [eshopv1] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Redis repository interfaces.
+2025-12-02T09:54:51.027+01:00  INFO 20068 --- [eshopv1] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-02T09:54:51.040+01:00  INFO 20068 --- [eshopv1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-02T09:54:51.041+01:00  INFO 20068 --- [eshopv1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-02T09:54:51.092+01:00  INFO 20068 --- [eshopv1] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1124 ms
+2025-12-02T09:54:51.272+01:00  INFO 20068 --- [eshopv1] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-02T09:54:51.320+01:00  INFO 20068 --- [eshopv1] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-02T09:54:51.634+01:00  INFO 20068 --- [eshopv1] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-02T09:54:51.678+01:00  INFO 20068 --- [eshopv1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-02T09:54:51.784+01:00  INFO 20068 --- [eshopv1] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1dac0784
+2025-12-02T09:54:51.786+01:00  INFO 20068 --- [eshopv1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-02T09:54:51.833+01:00  WARN 20068 --- [eshopv1] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-02T09:54:51.848+01:00  INFO 20068 --- [eshopv1] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/eshop?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.5
+	Default catalog/schema: eshop/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-02T09:54:52.504+01:00  INFO 20068 --- [eshopv1] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-02T09:54:52.551+01:00  INFO 20068 --- [eshopv1] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02T09:54:52.614+01:00  INFO 20068 --- [eshopv1] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-02T09:54:52.984+01:00  WARN 20068 --- [eshopv1] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-02T09:54:53.112+01:00  WARN 20068 --- [eshopv1] [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-12-02T09:54:53.370+01:00  INFO 20068 --- [eshopv1] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-12-02T09:54:53.439+01:00  INFO 20068 --- [eshopv1] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-02T09:54:53.446+01:00  INFO 20068 --- [eshopv1] [main] com.mwu.eshopv1.Eshopv1Application       : Started Eshopv1Application in 3.836 seconds (process running for 4.303)
+2025-12-02T09:54:53.971+01:00  INFO 20068 --- [eshopv1] [RMI TCP Connection(1)-172.28.144.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02T09:54:53.972+01:00  INFO 20068 --- [eshopv1] [RMI TCP Connection(1)-172.28.144.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-02T09:54:53.974+01:00  INFO 20068 --- [eshopv1] [RMI TCP Connection(1)-172.28.144.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-02T09:54:56.412+01:00 DEBUG 20068 --- [eshopv1] [http-nio-8080-exec-4] org.hibernate.SQL                        : 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.age,
+        u1_0.name 
+    from
+        user u1_0
+2025-12-02T09:55:20.909+01:00  INFO 20068 --- [eshopv1] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02T09:55:20.915+01:00  INFO 20068 --- [eshopv1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-02T09:55:20.935+01:00  INFO 20068 --- [eshopv1] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02T09:55:20.936+01:00  INFO 20068 --- [eshopv1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-02T09:55:20.941+01:00  INFO 20068 --- [eshopv1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
